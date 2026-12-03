@@ -1,25 +1,42 @@
-# Sales Performance Dashboard
-"An Excel-based Sales Performance Dashboard created to analyze sales, revenue, profit, and business performance using charts, pivot tables, and interactive visualizations."
-# Sales Performance Dashboard Using Excel
+# 📊 Sales Performance Dashboard – Excel
 
-## Project Overview
-This project is an interactive Sales Performance Dashboard created using Microsoft Excel. It provides a clear overview of business performance by analyzing revenue, profit, orders, and product sales.
+## 📌 Project Overview
+This project is an interactive **Sales Performance Dashboard** created using Microsoft Excel. It helps analyze business performance by tracking revenue, profit, orders, and product sales through interactive charts and visualizations.
 
-## Dashboard Features
-- **KPI Cards:** Total Revenue, Total Profit, Profit Margin, Orders, Average Order Value, and Units Sold.
-- **Interactive Filters:** Region, Category, and Segment.
-- **Monthly Revenue & Profit:** Tracks monthly sales and profit trends.
-- **Revenue by Category:** Shows category-wise revenue distribution.
-- **Revenue & Profit by Region:** Compares sales and profit across different regions.
-- **Revenue by Product:** Displays product-wise revenue performance.
+## 🎯 Dashboard Features
 
-## Tools & Skills Used
-- Microsoft Excel
-- Pivot Tables
-- Pivot Charts
-- Data Analysis
-- Data Visualization
-- Interactive Slicers
+- 💰 **Total Revenue** – Tracks overall business revenue.
+- 📈 **Total Profit** – Shows the total profit generated.
+- 📊 **Profit Margin** – Measures profitability percentage.
+- 🛒 **Total Orders** – Displays the number of orders.
+- 💵 **Average Order Value** – Calculates average revenue per order.
+- 📦 **Units Sold** – Shows total units sold.
 
-## Project Objective
-To analyze sales data, identify business trends, understand regional and product performance, and support better business decisions through interactive visualizations.
+## 🎛️ Interactive Filters
+- 🌍 Region
+- 🏷️ Category
+- 👥 Segment
+
+## 📉 Data Visualizations
+- 📅 Monthly Revenue & Profit Analysis
+- 🍩 Revenue by Category
+- 🌎 Revenue & Profit by Region
+- 📊 Revenue by Product
+
+## 🛠️ Tools & Technologies Used
+- 🟢 Microsoft Excel
+- 📋 Pivot Tables
+- 📊 Pivot Charts
+- 🎛️ Interactive Slicers
+- 🧹 Data Cleaning
+- 📈 Data Analysis & Visualization
+
+## 🎯 Project Objective
+To analyze sales data, identify business trends, understand regional and product performance, and generate meaningful insights to support better business decisions.
+
+## 💡 Key Learning
+- Data cleaning and organization
+- Creating interactive dashboards
+- Using Pivot Tables and Pivot Charts
+- Analyzing sales and profit trends
+- Presenting data through visual
